@@ -1,0 +1,50 @@
+body {
+    font-style: italic;
+    background: linear-gradient(lightskyblue, pink);
+    color: white;
+    text-shadow: 0 0 10px black;
+    font-size: 20px;
+
+}
+#first-section {
+    font-size: 20px;
+    color: white;
+    text-shadow: 0px 0px 9px black;
+    margin: 0 auto 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.cRTUo9uXcFe0PAZVaKdBswHaE8?rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    background-position: center;
+    width: 90%;
+    height: 500px;
+  
+    border: 2px solid black;
+    border-left: 10px solid black;
+    border-radius: 30px;
+}
+.center-text {
+    text-align: center;
+}
+ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: start;
+}
+.round-img {
+    width: 100px;
+    height: 100px;
+    border: 3px solid black;
+    border-radius: 50%;
+}
+.sections {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 3px solid black;
+    height: 225px;
+    padding: 20px;
+}
